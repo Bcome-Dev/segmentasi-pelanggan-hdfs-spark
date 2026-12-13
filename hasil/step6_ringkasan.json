@@ -1,0 +1,28 @@
+{
+  "nama_segmen": {
+    "1": "Aktif Baru-Baru Ini",
+    "3": "Loyal Bernilai Tinggi",
+    "2": "Tidak Aktif - Pembeli Banyak Berdiskon",
+    "0": "Tidak Aktif - Bernilai Rendah"
+  },
+  "uji_chisquare": [
+    {
+      "variabel": "customer_segment",
+      "chi2": 646.5558526906116,
+      "df": 9,
+      "p_value": 0.0
+    },
+    {
+      "variabel": "region",
+      "chi2": 16.67019501815499,
+      "df": 12,
+      "p_value": 0.1624302325676884
+    },
+    {
+      "variabel": "gender",
+      "chi2": 9.326684251802282,
+      "df": 6,
+      "p_value": 0.1560219399207583
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Setting default log level to "WARN".
+
+========================================================================
+EKSPERIMEN: local[1] (core=1)
+========================================================================
+  skala=0.25  pelanggan=  6,244  olah=  4.96s  mllib= 12.91s (58 iterasi)  silhouette=0.3731
+  skala=0.5   pelanggan= 12,478  olah=  3.65s  mllib=  9.00s (53 iterasi)  silhouette=0.3774
+  skala=1     pelanggan= 24,748  olah=  3.80s  mllib=  7.68s (48 iterasi)  silhouette=0.3768
+  skala=2     pelanggan= 49,496  olah=  5.39s  mllib=  7.39s (42 iterasi)  silhouette=0.3769
+  skala=4     pelanggan= 98,992  olah=  6.96s  mllib= 11.90s (75 iterasi)  silhouette=0.3769
+
+========================================================================
+EKSPERIMEN: local[2] (core=2)
+========================================================================
+  skala=0.25  pelanggan=  6,244  olah=  3.07s  mllib=  6.79s (58 iterasi)  silhouette=0.3731
+  skala=0.5   pelanggan= 12,478  olah=  2.47s  mllib=  3.67s (29 iterasi)  silhouette=0.3774
+  skala=1     pelanggan= 24,748  olah=  3.00s  mllib=  4.33s (35 iterasi)  silhouette=0.3770
+  skala=2     pelanggan= 49,496  olah=  3.88s  mllib=  5.27s (43 iterasi)  silhouette=0.3769
+  skala=4     pelanggan= 98,992  olah=  4.15s  mllib=  6.92s (54 iterasi)  silhouette=0.3769
+
+========================================================================
+EKSPERIMEN: local[4] (core=4)
+========================================================================
+  skala=0.25  pelanggan=  6,244  olah=  2.34s  mllib=  5.03s (58 iterasi)  silhouette=0.3731
+  skala=0.5   pelanggan= 12,478  olah=  2.47s  mllib=  4.19s (44 iterasi)  silhouette=0.3774
+  skala=1     pelanggan= 24,748  olah=  2.63s  mllib=  2.98s (24 iterasi)  silhouette=0.3769
+  skala=2     pelanggan= 49,496  olah=  3.08s  mllib=  5.55s (60 iterasi)  silhouette=0.3769
+  skala=4     pelanggan= 98,992  olah=  3.62s  mllib=  8.13s (90 iterasi)  silhouette=0.3769
+
+========================================================================
+RINGKASAN (median detik)
+========================================================================
+master  local[1]  local[2]  local[4]
+skala                               
+0.25       17.88      9.86      7.37
+0.50       12.42      6.13      6.66
+1.00       11.48      7.40      5.61
+2.00       12.80      9.45      8.67
+4.00       19.12     11.06     11.68
+
+  Speedup terhadap 1 core:
+master  local[1]  local[2]  local[4]
+skala                               
+0.25         1.0      1.81      2.42
+0.50         1.0      2.03      1.87
+1.00         1.0      1.55      2.05
+2.00         1.0      1.36      1.48
+4.00         1.0      1.73      1.64
+
+  Waktu latih K-Means per iterasi (detik):
+master  local[1]  local[2]  local[4]
+skala                               
+0.25       0.223     0.117     0.087
+0.50       0.170     0.126     0.095
+1.00       0.160     0.124     0.124
+2.00       0.176     0.122     0.093
+4.00       0.159     0.128     0.090
+
+  -> hasil/step7_eksperimen_skala.csv, hasil/step7_eksperimen_skala.png

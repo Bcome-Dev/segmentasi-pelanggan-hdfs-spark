@@ -1,0 +1,59 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Setting default log level to "WARN".
+
+========================================================================
+LANGKAH 4: PENENTUAN K OPTIMAL (Spark MLlib K-Means)
+========================================================================
+  Pelanggan: 24,748
+
+========================================================================
+Skenario A_perilaku: ['recency', 'frequency', 'monetary', 'avg_quantity', 'avg_discount_pct']
+========================================================================
+    skewness recency                   :   1.366  -> log1p
+    skewness frequency                 :   0.528
+    skewness monetary                  :   0.941
+    skewness avg_quantity              :   0.673
+    skewness avg_discount_pct          :   0.980
+
+      K           WCSS  Silhouette  Calinski-H  waktu(s)
+      2      91,895.76      0.3852     8,573.8      6.41
+      3      75,851.92      0.3801     7,810.4      6.76
+      4      66,598.64      0.3768     7,076.1      6.72
+      5      59,973.14      0.3055     6,576.5      4.67
+      6      54,800.65      0.3130     6,224.6      4.82
+      7      51,397.28      0.3127     5,803.5      5.56
+      8      48,316.14      0.3072     5,516.8      5.09
+      9      45,994.34      0.3094     5,226.8      3.00
+     10      44,010.89      0.3019     4,979.1      4.95
+
+========================================================================
+Skenario B_perilaku_demografi: ['recency', 'frequency', 'monetary', 'avg_quantity', 'avg_discount_pct', 'customer_age', 'customer_acquisition_cost']
+========================================================================
+    skewness recency                   :   1.366  -> log1p
+    skewness frequency                 :   0.528
+    skewness monetary                  :   0.941
+    skewness avg_quantity              :   0.673
+    skewness avg_discount_pct          :   0.980
+    skewness customer_age              :   0.010
+    skewness customer_acquisition_cost :   0.022
+
+      K           WCSS  Silhouette  Calinski-H  waktu(s)
+      2     141,389.69      0.2930     5,572.5      2.55
+      3     125,342.85      0.2799     4,726.8      4.90
+      4     115,814.22      0.2293     4,088.9      6.44
+      5     107,446.76      0.2350     3,787.1      8.19
+      6     101,522.61      0.2156     3,495.1      3.84
+      7      95,919.47      0.2143     3,323.5      7.96
+      8      91,556.02      0.2210     3,152.8      6.00
+      9      87,582.00      0.2156     3,024.1      7.43
+     10      84,573.76      0.2155     2,881.3      5.77
+
+========================================================================
+RINGKASAN
+========================================================================
+  A_perilaku            : silhouette tertinggi 0.3852 pada K=2
+  B_perilaku_demografi  : silhouette tertinggi 0.2930 pada K=2
+  Kandidat K (silhouette >= 0.3852 - 0.01): [2, 3, 4]
+  K final (skenario A_perilaku): 4
+
+  -> hasil/step4_evaluasi_k.csv, hasil/step4_evaluasi_k.png, hasil/step4_k_terpilih.json

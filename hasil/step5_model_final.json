@@ -1,0 +1,26 @@
+{
+  "K": 4,
+  "fitur": [
+    "recency",
+    "frequency",
+    "monetary",
+    "avg_quantity",
+    "avg_discount_pct"
+  ],
+  "log1p": [
+    "recency"
+  ],
+  "silhouette": 0.3768444425517407,
+  "WCSS": 66598.6445664351,
+  "iterasi": 58,
+  "pca_explained_variance": [
+    0.4003180372596338,
+    0.25559306332601633
+  ],
+  "ukuran_klaster": {
+    "0": 9373,
+    "1": 4129,
+    "2": 4774,
+    "3": 6472
+  }
+}

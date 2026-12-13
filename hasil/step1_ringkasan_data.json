@@ -1,0 +1,67 @@
+{
+  "transaksi": {
+    "baris": 138116,
+    "kolom": 46,
+    "duplikat": 0,
+    "null": {
+      "delivery_days": 24557,
+      "estimated_delivery_days": 24557,
+      "return_status": 128654,
+      "return_reason": 128654,
+      "customer_rating": 24557,
+      "review_sentiment": 24557,
+      "customer_review": 24557,
+      "campaign_name": 83233,
+      "coupon_code": 110502
+    }
+  },
+  "customer_master": {
+    "baris": 25000,
+    "kolom": 11,
+    "duplikat": 0,
+    "null": {}
+  },
+  "order_items": {
+    "baris": 397569,
+    "kolom": 12,
+    "duplikat": 0,
+    "null": {}
+  },
+  "product_catalog": {
+    "baris": 1175,
+    "kolom": 9,
+    "duplikat": 0,
+    "null": {}
+  },
+  "dataset_statistics": {
+    "baris": 1,
+    "kolom": 11,
+    "duplikat": 0,
+    "null": {}
+  },
+  "relasi": {
+    "baris_transaksi": 138116,
+    "order_unik": 138116,
+    "pelanggan_bertransaksi": 24911,
+    "pelanggan_master": 25000,
+    "cust_trx_tanpa_master": 0,
+    "cust_master_tanpa_trx": 89,
+    "order_item_tanpa_header": 0,
+    "item_tanpa_produk": 0,
+    "tanggal_awal": "2021-01-01",
+    "tanggal_akhir": "2025-12-31"
+  },
+  "order_status": {
+    "Completed": 113559,
+    "Returned": 9462,
+    "Cancelled": 8398,
+    "Pending": 6697
+  },
+  "data_tidak_valid": {
+    "net_sales_<=0": 0,
+    "quantity_<=0": 0,
+    "diskon_negatif": 0,
+    "net_sales_tidak_konsisten": 0,
+    "usia_di_luar_15_100": 0
+  }
+}

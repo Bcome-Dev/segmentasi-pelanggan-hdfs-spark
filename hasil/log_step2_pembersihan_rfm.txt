@@ -1,0 +1,31 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Setting default log level to "WARN".
+
+========================================================================
+LANGKAH 2: PEMBERSIHAN DATA & AGREGASI RFM
+========================================================================
+  baris_awal                        : 138,116
+  setelah_hapus_duplikat_order      : 138,116
+  setelah_hapus_kunci_kosong        : 138,116
+  setelah_hapus_nilai_tidak_valid   : 138,116
+  setelah_filter_completed          : 113,559
+
+  Tanggal referensi Recency: 2025-12-31
+  Jumlah pelanggan unik (1 baris = 1 pelanggan): 24,748
+
+  Statistik deskriptif fitur level pelanggan:
++-------+------------------+------------------+-----------------+------------------+-------------------+
+|summary|recency           |frequency         |monetary         |avg_quantity      |avg_discount_pct   |
++-------+------------------+------------------+-----------------+------------------+-------------------+
+|count  |24748             |24748             |24748            |24748             |24748              |
+|mean   |363.39530467108455|4.588613221270406 |5826.565318409574|5.7169934390538115|0.17392708207049482|
+|stddev |349.98958760088567|2.0817986867719176|3629.48165895659 |1.845789983197573 |0.06542567015090493|
+|min    |0                 |1                 |22.55            |1.0               |3.74859427714607E-4|
+|25%    |88                |3                 |3097.85          |4.5               |0.1290010206707892 |
+|50%    |259               |4                 |5224.77          |5.6               |0.16549159294764232|
+|75%    |525               |6                 |7904.31          |6.75              |0.2087726444780515 |
+|max    |1825              |15                |27671.95         |20.0              |0.5999989882229148 |
++-------+------------------+------------------+-----------------+------------------+-------------------+
+
+  Disimpan ke HDFS: hdfs://localhost:8020/proyek_akhir/processed/transaksi_bersih.parquet
+  Disimpan ke HDFS: hdfs://localhost:8020/proyek_akhir/processed/pelanggan_rfm.parquet

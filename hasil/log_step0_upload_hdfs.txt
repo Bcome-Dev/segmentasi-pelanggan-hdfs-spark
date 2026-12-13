@@ -1,0 +1,91 @@
+== 0.1 Status cluster HDFS ==
+Configured Capacity: 250375106560 (233.18 GB)
+Present Capacity: 135340052530 (126.05 GB)
+DFS Remaining: 135250726912 (125.96 GB)
+DFS Used: 89325618 (85.19 MB)
+DFS Used%: 0.07%
+Replicated Blocks:
+	Under replicated blocks: 0
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+Erasure Coded Block Groups: 
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+
+== 0.2 Membuat direktori HDFS ==
+
+== 0.3 Mengunggah dataset mentah ke HDFS ==
+  -> customer_master.csv
+  -> dataset_statistics.csv
+  -> ecommerce_sales_customer_analytics_150k.csv
+  -> order_items.csv
+  -> product_catalog.csv
+
+== 0.4 Bukti: struktur direktori dan ukuran file di HDFS ==
+drwxrwxrwx   - hadoop supergroup          0 2026-12-12 17:19 /proyek_akhir/processed
+drwxrwxrwx   - hadoop supergroup          0 2026-12-12 17:21 /proyek_akhir/raw
+-rwxrwxrwx   1 hadoop supergroup    2228573 2026-12-12 17:20 /proyek_akhir/raw/customer_master.csv
+-rwxrwxrwx   1 hadoop supergroup        284 2026-12-12 17:20 /proyek_akhir/raw/dataset_statistics.csv
+-rwxrwxrwx   1 hadoop supergroup   48714342 2026-12-12 17:20 /proyek_akhir/raw/ecommerce_sales_customer_analytics_150k.csv
+-rwxrwxrwx   1 hadoop supergroup   37490492 2026-12-12 17:21 /proyek_akhir/raw/order_items.csv
+-rwxrwxrwx   1 hadoop supergroup     154728 2026-12-12 17:21 /proyek_akhir/raw/product_catalog.csv
+
+2.1 M    2.1 M    /proyek_akhir/raw/customer_master.csv
+284      284      /proyek_akhir/raw/dataset_statistics.csv
+46.5 M   46.5 M   /proyek_akhir/raw/ecommerce_sales_customer_analytics_150k.csv
+35.8 M   35.8 M   /proyek_akhir/raw/order_items.csv
+151.1 K  151.1 K  /proyek_akhir/raw/product_catalog.csv
+
+== 0.5 Bukti: 3 baris pertama transaksi dibaca langsung dari HDFS ==
+order_id,order_date,order_time,order_status,sales_channel,customer_id,customer_name,customer_age,gender,customer_segment,customer_type,customer_city,customer_state,customer_country,region,customer_pos
+ORD-301242,2023-11-06,16:37:47,Completed,Mobile App,CUST-003102,Jasmine Ryan,55,Male,Consumer,Loyal,Lake Williamberg,Texas,USA,South,86040,Digital Wallet,Paid,USD,Standard,WH-003,3.0,3.0,On Time,,,3.5
+ORD-773460,2025-12-24,01:22:36,Completed,Website,CUST-003124,Scott Chase,26,Male,Premium,Loyal,Kristyport,Baden-Württemberg,Germany,South,62538,Debit Card,Pending,EUR,Economy,WH-005,10.0,10.0,On Time
+
+== 0.6 Kesehatan blok file (fsck) ==
+Connecting to namenode via http://namenode:9870/fsck?ugi=hadoop&files=1&blocks=1&path=%2Fproyek_akhir%2Fraw
+Status: HEALTHY
+ Number of data-nodes:	1
+ Number of racks:		1
+ Total dirs:			1
+ Total symlinks:		0
+
+Replicated Blocks:
+ Total size:	88588419 B
+ Total files:	5
+ Total blocks (validated):	5 (avg. block size 17717683 B)
+ Minimally replicated blocks:	5 (100.0 %)
+ Over-replicated blocks:	0 (0.0 %)
+ Under-replicated blocks:	0 (0.0 %)
+ Mis-replicated blocks:		0 (0.0 %)
+ Default replication factor:	1
+ Average block replication:	1.0
+ Missing blocks:		0
+ Corrupt blocks:		0
+ Missing replicas:		0 (0.0 %)
+ Blocks queued for replication:	0
+
+Erasure Coded Block Groups:
+ Total size:	0 B
+ Total files:	0
+ Total block groups (validated):	0
+ Minimally erasure-coded block groups:	0
+ Over-erasure-coded block groups:	0
+ Under-erasure-coded block groups:	0
+ Unsatisfactory placement block groups:	0
+ Average block group size:	0.0
+ Missing block groups:		0
+ Corrupt block groups:		0
+ Missing internal blocks:	0
+ Blocks queued for replication:	0
+FSCK ended at Sat Dec 12 17:21:37 UTC 2026 in 14 milliseconds
+
+
+The filesystem under path '/proyek_akhir/raw' is HEALTHY

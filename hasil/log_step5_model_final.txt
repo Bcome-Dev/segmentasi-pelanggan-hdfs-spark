@@ -1,0 +1,45 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Setting default log level to "WARN".
+
+========================================================================
+LANGKAH 5: MODEL K-MEANS FINAL (K=4, fitur=['recency', 'frequency', 'monetary', 'avg_quantity', 'avg_discount_pct'])
+========================================================================
+  Fitur dengan log1p: ['recency']
+  Silhouette model final: 0.3768 | WCSS: 66,598.64 | iterasi: 58
+
+  Jumlah anggota per klaster:
+ cluster  count  persen
+       0   9373   37.87
+       1   4129   16.68
+       2   4774   19.29
+       3   6472   26.15
+
+  Centroid (skala terstandar, z-score):
+         recency  frequency  monetary  avg_quantity  avg_discount_pct
+cluster                                                              
+0          0.480     -0.518    -0.657        -0.661            -0.572
+1         -1.548      0.199    -0.010         0.045             0.553
+2          0.545     -0.659    -0.294         1.019             0.879
+3         -0.109      1.110     1.175         0.177            -0.174
+
+========================================================================
+UJI STABILITAS (5 seed berbeda)
+========================================================================
+  seed=1     silhouette=0.3768 WCSS=66,598.64 ukuran=[9373, 6472, 4774, 4129]
+  seed=7     silhouette=0.3768 WCSS=66,598.64 ukuran=[9373, 6472, 4774, 4129]
+  seed=42    silhouette=0.3768 WCSS=66,598.64 ukuran=[9373, 6472, 4774, 4129]
+  seed=123   silhouette=0.3768 WCSS=66,598.64 ukuran=[9373, 6472, 4774, 4129]
+  seed=2026  silhouette=0.3769 WCSS=66,598.64 ukuran=[9371, 6476, 4769, 4132]
+
+  PCA: PC1=40.03%, PC2=25.56%, total=65.59%
+  Loading PCA:
+                    PC1    PC2
+recency          -0.400 -0.013
+frequency         0.590  0.340
+monetary          0.627  0.108
+avg_quantity      0.279 -0.628
+avg_discount_pct  0.143 -0.691
+
+  Model disimpan ke HDFS : hdfs://localhost:8020/proyek_akhir/processed/model_kmeans_k4
+  Hasil klaster ke HDFS  : hdfs://localhost:8020/proyek_akhir/processed/pelanggan_klaster.parquet
+  -> hasil/step5_pca_klaster.png, step5_centroid_terstandar.csv, step5_stabilitas_seed.csv, step5_pca_loading.csv, step5_model_final.json

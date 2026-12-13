@@ -1,0 +1,74 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Setting default log level to "WARN".
+
+========================================================================
+LANGKAH 6: PROFILING KLASTER
+========================================================================
+cluster                                        0                    1                                       2                      3
+segmen             Tidak Aktif - Bernilai Rendah  Aktif Baru-Baru Ini  Tidak Aktif - Pembeli Banyak Berdiskon  Loyal Bernilai Tinggi
+jumlah_pelanggan                            9373                 4129                                    4774                   6472
+persen_pelanggan                           37.87                16.68                                   19.29                  26.15
+persen_pendapatan                          22.37                16.58                                   15.76                  45.29
+recency_mean                               500.4                 35.7                                   537.6                  245.5
+recency_median                               407                   28                                     424                    188
+frequency_mean                              3.51                  5.0                                    3.22                    6.9
+frequency_median                               4                    5                                       3                      7
+monetary_mean                            3442.11              5789.33                                 4758.92               10091.11
+monetary_median                          3327.85              5587.37                                 4588.08                9558.41
+avg_quantity_mean                            4.5                  5.8                                     7.6                   6.04
+discount_pct_mean                          13.65                21.01                                   23.15                  16.26
+age_mean                                    45.9                 45.9                                    46.0                   45.8
+cac_mean                                   42.12                42.44                                   42.16                  42.08
+
+========================================================================
+TABULASI SILANG & UJI CHI-SQUARE
+========================================================================
+
+  Klaster x customer_segment (% baris):
+                                        Business  Consumer  Premium    VIP
+segmen                                                                    
+Aktif Baru-Baru Ini                         9.61     48.99    29.79  11.60
+Loyal Bernilai Tinggi                      10.04     57.66    22.91   9.38
+Tidak Aktif - Bernilai Rendah              11.16     60.59    19.96   8.29
+Tidak Aktif - Pembeli Banyak Berdiskon      8.40     43.44    34.48  13.68
+  Chi-square: chi2=646.56, df=9, p=0.0000
+
+  Klaster x region (% baris):
+                                        Central   East  North  South   West
+segmen                                                                     
+Aktif Baru-Baru Ini                       22.11  15.81  11.82  31.82  18.43
+Loyal Bernilai Tinggi                     20.78  14.96  12.78  31.88  19.61
+Tidak Aktif - Bernilai Rendah             21.31  16.07  11.65  31.77  19.20
+Tidak Aktif - Pembeli Banyak Berdiskon    22.06  14.87  12.30  32.57  18.20
+  Chi-square: chi2=16.67, df=12, p=0.1624
+
+  Klaster x gender (% baris):
+                                        Female   Male  Non-Binary
+segmen                                                           
+Aktif Baru-Baru Ini                      49.41  46.67        3.92
+Loyal Bernilai Tinggi                    48.45  48.08        3.46
+Tidak Aktif - Bernilai Rendah            48.03  47.95        4.02
+Tidak Aktif - Pembeli Banyak Berdiskon   47.13  48.64        4.23
+  Chi-square: chi2=9.33, df=6, p=0.1560
+
+========================================================================
+KATEGORI PRODUK KHAS PER KLASTER
+========================================================================
++--------------------------------------+----------------------+-----------------+----------------+-----+---------+
+|segmen                                |product_category      |pangsa_segmen_pct|pangsa_total_pct|lift |peringkat|
++--------------------------------------+----------------------+-----------------+----------------+-----+---------+
+|Aktif Baru-Baru Ini                   |Beauty & Personal Care|2.69             |2.46            |1.092|1        |
+|Aktif Baru-Baru Ini                   |Health & Wellness     |5.22             |4.8             |1.087|2        |
+|Aktif Baru-Baru Ini                   |Grocery               |1.68             |1.56            |1.079|3        |
+|Loyal Bernilai Tinggi                 |Electronics           |23.97            |21.36           |1.122|1        |
+|Loyal Bernilai Tinggi                 |Jewelry               |13.75            |13.26           |1.036|2        |
+|Loyal Bernilai Tinggi                 |Home Appliances       |13.39            |12.94           |1.035|3        |
+|Tidak Aktif - Bernilai Rendah         |Books & Media         |1.72             |1.47            |1.166|1        |
+|Tidak Aktif - Bernilai Rendah         |Grocery               |1.8              |1.56            |1.152|2        |
+|Tidak Aktif - Bernilai Rendah         |Beauty & Personal Care|2.75             |2.46            |1.116|3        |
+|Tidak Aktif - Pembeli Banyak Berdiskon|Pet Supplies          |3.61             |3.32            |1.087|1        |
+|Tidak Aktif - Pembeli Banyak Berdiskon|Toys & Games          |3.1              |2.86            |1.084|2        |
+|Tidak Aktif - Pembeli Banyak Berdiskon|Baby & Kids           |5.44             |5.08            |1.071|3        |
++--------------------------------------+----------------------+-----------------+----------------+-----+---------+
+
+  -> hasil/step6_profil_klaster.csv, step6_crosstab_*.csv, step6_uji_chisquare.csv, step6_kategori_per_klaster.csv

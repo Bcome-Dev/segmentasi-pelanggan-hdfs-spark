@@ -1,0 +1,114 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Setting default log level to "WARN".
+
+========================================================================
+LANGKAH 1: EKSPLORASI & VALIDASI DATA (sumber: hdfs://localhost:8020/proyek_akhir/raw)
+========================================================================
+
+--- ecommerce_sales_customer_analytics_150k.csv ---
+  Baris: 138,116 | Kolom: 46 | Duplikat baris: 0
+  Kolom kosong: delivery_days=24,557, estimated_delivery_days=24,557, return_status=128,654, return_reason=128,654, customer_rating=24,557, review_sentiment=24,557, customer_review=24,557, campaign_name=83,233, coupon_code=110,502
+
+--- customer_master.csv ---
+  Baris: 25,000 | Kolom: 11 | Duplikat baris: 0
+  Kolom kosong: tidak ada
+
+--- order_items.csv ---
+  Baris: 397,569 | Kolom: 12 | Duplikat baris: 0
+  Kolom kosong: tidak ada
+
+--- product_catalog.csv ---
+  Baris: 1,175 | Kolom: 9 | Duplikat baris: 0
+  Kolom kosong: tidak ada
+
+--- dataset_statistics.csv ---
+  Baris: 1 | Kolom: 11 | Duplikat baris: 0
+  Kolom kosong: tidak ada
+
+========================================================================
+SKEMA TABEL TRANSAKSI (tipe data hasil inferensi Spark)
+========================================================================
+root
+ |-- order_id: string (nullable = true)
+ |-- order_date: date (nullable = true)
+ |-- order_time: timestamp (nullable = true)
+ |-- order_status: string (nullable = true)
+ |-- sales_channel: string (nullable = true)
+ |-- customer_id: string (nullable = true)
+ |-- customer_name: string (nullable = true)
+ |-- customer_age: integer (nullable = true)
+ |-- gender: string (nullable = true)
+ |-- customer_segment: string (nullable = true)
+ |-- customer_type: string (nullable = true)
+ |-- customer_city: string (nullable = true)
+ |-- customer_state: string (nullable = true)
+ |-- customer_country: string (nullable = true)
+ |-- region: string (nullable = true)
+ |-- customer_postal_code: integer (nullable = true)
+ |-- payment_method: string (nullable = true)
+ |-- payment_status: string (nullable = true)
+ |-- currency: string (nullable = true)
+ |-- shipping_method: string (nullable = true)
+ |-- warehouse: string (nullable = true)
+ |-- delivery_days: double (nullable = true)
+ |-- estimated_delivery_days: double (nullable = true)
+ |-- delivery_status: string (nullable = true)
+ |-- return_status: string (nullable = true)
+ |-- return_reason: string (nullable = true)
+ |-- customer_rating: double (nullable = true)
+ |-- review_sentiment: string (nullable = true)
+ |-- customer_review: string (nullable = true)
+ |-- marketing_channel: string (nullable = true)
+ |-- campaign_name: string (nullable = true)
+ |-- coupon_code: string (nullable = true)
+ |-- loyalty_points_earned: integer (nullable = true)
+ |-- loyalty_points_redeemed: integer (nullable = true)
+ |-- quantity: integer (nullable = true)
+ |-- gross_sales: double (nullable = true)
+ |-- discount_amount: double (nullable = true)
+ |-- tax_amount: double (nullable = true)
+ |-- shipping_cost: double (nullable = true)
+ |-- net_sales: double (nullable = true)
+ |-- product_cost: double (nullable = true)
+ |-- profit: double (nullable = true)
+ |-- profit_margin_percentage: double (nullable = true)
+ |-- customer_lifetime_value: double (nullable = true)
+ |-- is_repeat_customer: boolean (nullable = true)
+ |-- customer_order_count: integer (nullable = true)
+
+
+========================================================================
+VALIDASI KUNCI RELASI ANTAR TABEL (Spark SQL)
+========================================================================
+  baris_transaksi             : 138,116
+  order_unik                  : 138,116
+  pelanggan_bertransaksi      : 24,911
+  pelanggan_master            : 25,000
+  cust_trx_tanpa_master       : 0
+  cust_master_tanpa_trx       : 89
+  order_item_tanpa_header     : 0
+  item_tanpa_produk           : 0
+  tanggal_awal                : 2021-01-01
+  tanggal_akhir               : 2025-12-31
+
+========================================================================
+PEMERIKSAAN DATA TIDAK VALID
+========================================================================
++------------+------+
+|order_status| count|
++------------+------+
+|   Completed|113559|
+|    Returned|  9462|
+|   Cancelled|  8398|
+|     Pending|  6697|
++------------+------+
+
+  net_sales_<=0               : 0
+  quantity_<=0                : 0
+  diskon_negatif              : 0
+  net_sales_tidak_konsisten   : 0
+  usia_di_luar_15_100         : 0
+
+  Catatan: pesanan Cancelled/Returned/Pending bukan pendapatan riil -> difilter di Langkah 2.
+
+  Ringkasan disimpan ke hasil/step1_ringkasan_data.json

@@ -1,0 +1,55 @@
+{
+  "skenario_utama": "A_perilaku",
+  "k_silhouette_tertinggi": 2,
+  "toleransi_silhouette": 0.01,
+  "kandidat_k": [
+    2,
+    3,
+    4
+  ],
+  "k_final": 4,
+  "skenario": {
+    "A_perilaku": {
+      "fitur": [
+        "recency",
+        "frequency",
+        "monetary",
+        "avg_quantity",
+        "avg_discount_pct"
+      ],
+      "skewness": {
+        "recency": 1.3657743573179524,
+        "frequency": 0.5279287656213394,
+        "monetary": 0.9413417874106035,
+        "avg_quantity": 0.6731981247635287,
+        "avg_discount_pct": 0.9800056103364293
+      },
+      "log1p": [
+        "recency"
+      ]
+    },
+    "B_perilaku_demografi": {
+      "fitur": [
+        "recency",
+        "frequency",
+        "monetary",
+        "avg_quantity",
+        "avg_discount_pct",
+        "customer_age",
+        "customer_acquisition_cost"
+      ],
+      "skewness": {
+        "recency": 1.3657743573179524,
+        "frequency": 0.5279287656213394,
+        "monetary": 0.9413417874106035,
+        "avg_quantity": 0.6731981247635287,
+        "avg_discount_pct": 0.9800056103364293,
+        "customer_age": 0.009548020499119585,
+        "customer_acquisition_cost": 0.022232355434013338
+      },
+      "log1p": [
+        "recency"
+      ]
+    }
+  }
+}

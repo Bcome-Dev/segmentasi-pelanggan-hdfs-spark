@@ -1,0 +1,5 @@
+cluster,segmen,jumlah_pelanggan,persen_pelanggan,persen_pendapatan,recency_mean,recency_median,frequency_mean,frequency_median,monetary_mean,monetary_median,avg_quantity_mean,discount_pct_mean,age_mean,cac_mean
+0,Tidak Aktif - Bernilai Rendah,9373,37.87,22.37,500.4,407,3.51,4,3442.11,3327.85,4.5,13.65,45.9,42.12
+1,Aktif Baru-Baru Ini,4129,16.68,16.58,35.7,28,5.0,5,5789.33,5587.37,5.8,21.01,45.9,42.44
+2,Tidak Aktif - Pembeli Banyak Berdiskon,4774,19.29,15.76,537.6,424,3.22,3,4758.92,4588.08,7.6,23.15,46.0,42.16
+3,Loyal Bernilai Tinggi,6472,26.15,45.29,245.5,188,6.9,7,10091.11,9558.41,6.04,16.26,45.8,42.08

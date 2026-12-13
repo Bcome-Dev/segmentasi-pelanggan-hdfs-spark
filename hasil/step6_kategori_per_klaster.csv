@@ -1,0 +1,61 @@
+segmen,product_category,pangsa_segmen_pct,pangsa_total_pct,lift,peringkat
+Aktif Baru-Baru Ini,Beauty & Personal Care,2.69,2.46,1.092,1
+Aktif Baru-Baru Ini,Health & Wellness,5.22,4.8,1.087,2
+Aktif Baru-Baru Ini,Grocery,1.68,1.56,1.079,3
+Aktif Baru-Baru Ini,Books & Media,1.59,1.47,1.077,4
+Aktif Baru-Baru Ini,Pet Supplies,3.57,3.32,1.074,5
+Aktif Baru-Baru Ini,Toys & Games,3.06,2.86,1.071,6
+Aktif Baru-Baru Ini,Office Supplies,4.91,4.61,1.065,7
+Aktif Baru-Baru Ini,Fashion,4.07,3.88,1.048,8
+Aktif Baru-Baru Ini,Automotive,8.71,8.51,1.023,9
+Aktif Baru-Baru Ini,Baby & Kids,5.19,5.08,1.022,10
+Aktif Baru-Baru Ini,Sports & Outdoors,8.22,8.16,1.007,11
+Aktif Baru-Baru Ini,Home & Kitchen,5.71,5.71,0.999,12
+Aktif Baru-Baru Ini,Home Appliances,12.8,12.94,0.989,13
+Aktif Baru-Baru Ini,Jewelry,12.79,13.26,0.964,14
+Aktif Baru-Baru Ini,Electronics,19.79,21.36,0.927,15
+Loyal Bernilai Tinggi,Electronics,23.97,21.36,1.122,1
+Loyal Bernilai Tinggi,Jewelry,13.75,13.26,1.036,2
+Loyal Bernilai Tinggi,Home Appliances,13.39,12.94,1.035,3
+Loyal Bernilai Tinggi,Automotive,8.37,8.51,0.984,4
+Loyal Bernilai Tinggi,Sports & Outdoors,7.92,8.16,0.97,5
+Loyal Bernilai Tinggi,Home & Kitchen,5.41,5.71,0.947,6
+Loyal Bernilai Tinggi,Office Supplies,4.27,4.61,0.925,7
+Loyal Bernilai Tinggi,Baby & Kids,4.66,5.08,0.917,8
+Loyal Bernilai Tinggi,Fashion,3.55,3.88,0.915,9
+Loyal Bernilai Tinggi,Health & Wellness,4.36,4.8,0.909,10
+Loyal Bernilai Tinggi,Toys & Games,2.56,2.86,0.898,11
+Loyal Bernilai Tinggi,Pet Supplies,2.97,3.32,0.893,12
+Loyal Bernilai Tinggi,Beauty & Personal Care,2.18,2.46,0.885,13
+Loyal Bernilai Tinggi,Grocery,1.37,1.56,0.875,14
+Loyal Bernilai Tinggi,Books & Media,1.27,1.47,0.864,15
+Tidak Aktif - Bernilai Rendah,Books & Media,1.72,1.47,1.166,1
+Tidak Aktif - Bernilai Rendah,Grocery,1.8,1.56,1.152,2
+Tidak Aktif - Bernilai Rendah,Beauty & Personal Care,2.75,2.46,1.116,3
+Tidak Aktif - Bernilai Rendah,Fashion,4.31,3.88,1.109,4
+Tidak Aktif - Bernilai Rendah,Baby & Kids,5.57,5.08,1.097,5
+Tidak Aktif - Bernilai Rendah,Pet Supplies,3.64,3.32,1.096,6
+Tidak Aktif - Bernilai Rendah,Toys & Games,3.12,2.86,1.091,7
+Tidak Aktif - Bernilai Rendah,Health & Wellness,5.19,4.8,1.081,8
+Tidak Aktif - Bernilai Rendah,Office Supplies,4.93,4.61,1.069,9
+Tidak Aktif - Bernilai Rendah,Home & Kitchen,6.07,5.71,1.062,10
+Tidak Aktif - Bernilai Rendah,Sports & Outdoors,8.58,8.16,1.051,11
+Tidak Aktif - Bernilai Rendah,Automotive,8.72,8.51,1.025,12
+Tidak Aktif - Bernilai Rendah,Jewelry,12.78,13.26,0.964,13
+Tidak Aktif - Bernilai Rendah,Home Appliances,12.27,12.94,0.948,14
+Tidak Aktif - Bernilai Rendah,Electronics,18.57,21.36,0.869,15
+Tidak Aktif - Pembeli Banyak Berdiskon,Pet Supplies,3.61,3.32,1.087,1
+Tidak Aktif - Pembeli Banyak Berdiskon,Toys & Games,3.1,2.86,1.084,2
+Tidak Aktif - Pembeli Banyak Berdiskon,Baby & Kids,5.44,5.08,1.071,3
+Tidak Aktif - Pembeli Banyak Berdiskon,Books & Media,1.57,1.47,1.065,4
+Tidak Aktif - Pembeli Banyak Berdiskon,Home & Kitchen,6.06,5.71,1.062,5
+Tidak Aktif - Pembeli Banyak Berdiskon,Beauty & Personal Care,2.62,2.46,1.061,6
+Tidak Aktif - Pembeli Banyak Berdiskon,Grocery,1.64,1.56,1.051,7
+Tidak Aktif - Pembeli Banyak Berdiskon,Health & Wellness,5.03,4.8,1.05,8
+Tidak Aktif - Pembeli Banyak Berdiskon,Office Supplies,4.82,4.61,1.044,9
+Tidak Aktif - Pembeli Banyak Berdiskon,Fashion,4.0,3.88,1.031,10
+Tidak Aktif - Pembeli Banyak Berdiskon,Sports & Outdoors,8.19,8.16,1.004,11
+Tidak Aktif - Pembeli Banyak Berdiskon,Home Appliances,12.8,12.94,0.989,12
+Tidak Aktif - Pembeli Banyak Berdiskon,Jewelry,13.1,13.26,0.988,13
+Tidak Aktif - Pembeli Banyak Berdiskon,Automotive,8.39,8.51,0.986,14
+Tidak Aktif - Pembeli Banyak Berdiskon,Electronics,19.62,21.36,0.919,15
